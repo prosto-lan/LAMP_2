@@ -1,0 +1,64 @@
+:root {
+  --primary-bg: #000;
+  --secondary-bg: #121212;
+  --sidebar-bg: #000;
+  --text-color: #fff;
+  --light-gray-text: #b3b3b3;
+  --green: #1db954;
+  --border-color: #282828;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  overflow: hidden;
+}
+
+.app-container {
+  display: grid;
+  grid-template-areas:
+    "sidebar main"
+    "player player";
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: 1fr 90px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: var(--sidebar-bg);
+  padding: 20px 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  grid-area: main;
+  background: linear-gradient(to bottom, #1A1A1A 0%, var(--secondary-bg) 30%, var(--secondary-bg) 100%);
+  overflow-y: auto;
+}
+
+.player-bar {
+  grid-area: player;
+  background-color: #181818;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.loading-state, .error-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    font-size: 20px;
+    color: var(--light-gray-text);
+}

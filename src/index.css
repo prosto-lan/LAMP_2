@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Глобальные стили */
+body {
+  background-color: #021214; /* cyber-background */
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden; /* Чтобы не было двойных скроллов */
+}
+
+/* Красивый скроллбар в стиле киберпанк */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #021214; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: #115e59; /* cyber-secondary */
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2dd4bf; /* cyber-primary */
+}
+
+/* Убираем стандартные стили для input range (ползунок громкости) */
+input[type=range] {
+  -webkit-appearance: none; 
+  background: transparent; 
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+}
+
+input[type=range]:focus {
+  outline: none; 
+}
